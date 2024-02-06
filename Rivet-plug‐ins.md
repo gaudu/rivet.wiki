@@ -1,5 +1,3 @@
-### Plug-in list
-
 * HARP_2008_I778842 (https://inspirehep.net/literature/778842)
 * HARPCDP_2010_I863735 (https://inspirehep.net/literature/863735)
 * LHCB_2011_I891233 (https://inspirehep.net/literature/891233)
